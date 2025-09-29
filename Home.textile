@@ -39,12 +39,12 @@ Piekļuve pie web interfeisa
 
 
 
-XXX.Konfigurēt MQTT serveri, kur nosūtīt datus  
+4.Opcionāli var konfigurēt MQTT serveri, kur nosūtīt datus  
 
 <img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/51f26953-db43-4d94-8d84-b7398c1b9e18" />
 
 
-Piekļuve no Homeasistant puses  
+5.Piekļuve no Homeasistant puses  
 
 <img width="1583" height="528" alt="image" src="https://github.com/user-attachments/assets/e13dda50-2ccd-41a2-8ef6-acc6df0c3113" />
 
