@@ -9,16 +9,16 @@ Sensors ir aprīkots ar 47Ω, ¼ W aizsargājošu pretestību
 
 
 
-Flašot uz ESP32 Tasmota (Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at [tasmota.github.io/docs](https://tasmota.github.io/docs)
+1.Flašot uz ESP32 Tasmota (Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at [tasmota.github.io/docs](https://tasmota.github.io/docs)
 
 Tasmota konfigurācija:
 
-1.Konfigurēt input pin Piemēram PIN 16 kā skaitītāju (Counter) 
+2.Konfigurēt input pin. Piemēram, izmantojam PIN 16 kā skaitītāju (Counter) 
 <img width="363" height="641" alt="image" src="https://github.com/user-attachments/assets/d751170b-6cef-41d9-98aa-9d0062672e49" />
-
-2.Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistoru un noklusēti tas būs HIGH
+Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistoru un noklusēti tas būs HIGH
 
 <img width="502" height="863" alt="image" src="https://github.com/user-attachments/assets/c3631d7c-59c9-463e-ac82-799d48f1e318" />
+
 
 3.Pievienot sensoru pie ESP32 GND un PIN 16  
 
@@ -27,18 +27,17 @@ Tasmota konfigurācija:
 
 Piekļuve pie web interfeisa
 Ar komandu 
--COUNTER1 var ievadīt sākotnējo skatītāja rādījumu pie  COUNTER1 9030
+-COUNTER1 - var ievadīt sākotnējo skatītāja rādījumu pie  COUNTER1 9030
 -CounterDebounce - nosaka minimālo laiku milisekundēs starp skaitījumiem
 -CounterDebounceLow - mosaka minimālo laiku milisekundēs, kad slēdzim ir jābūt nospiestam, lai ieskaitītu skaitījumu
 dokumentācija: https://tasmota.github.io/docs/Commands/#sensors
 
-
 <img width="403" height="481" alt="image" src="https://github.com/user-attachments/assets/455d251f-5490-4645-ba52-5d753e6fa919" />  
 
-CounterDebounceLow
 
 
-2.Konfigurēt MQTT serveri, kur nosūtīt datus  
+
+XXX.Konfigurēt MQTT serveri, kur nosūtīt datus  
 
 <img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/51f26953-db43-4d94-8d84-b7398c1b9e18" />
 
