@@ -12,6 +12,10 @@ Tasmota konfigurācija:
 1.Konfigurēt input pin Piemēram PIN 16 kā skaitītāju (Counter) 
 <img width="363" height="641" alt="image" src="https://github.com/user-attachments/assets/d751170b-6cef-41d9-98aa-9d0062672e49" />
 
+Pin HIGH
+
+<img width="502" height="863" alt="image" src="https://github.com/user-attachments/assets/c3631d7c-59c9-463e-ac82-799d48f1e318" />
+
 2.Konfigurēt MQTT serveri, kur nosūtīt datus  
 
 <img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/51f26953-db43-4d94-8d84-b7398c1b9e18" />
@@ -19,6 +23,4 @@ Tasmota konfigurācija:
 
 <img width="403" height="481" alt="image" src="https://github.com/user-attachments/assets/455d251f-5490-4645-ba52-5d753e6fa919" />  
 
-teksts
 
-<img width="502" height="863" alt="image" src="https://github.com/user-attachments/assets/c3631d7c-59c9-463e-ac82-799d48f1e318" />
