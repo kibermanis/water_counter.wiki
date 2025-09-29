@@ -3,6 +3,10 @@ Welcome to the water_counter wiki!
 Nepieciešamās komponentes:
 1. ESP32 
 2. Zenner impulsa modulis priekš ETKD/ETWD/MTWD ūdens skaitītājiem https://www.sanobaltic.com/lv/produkts/impulsa-modulis-udens-skaititajiem/
+Sensors ir aprīkots ar 47Ω, ¼ W aizsargājošu pretestību 
+<img width="292" height="188" alt="image" src="https://github.com/user-attachments/assets/b314617f-ff1b-423f-ad04-c9cdd3b7d0f7" />
+
+
 
 
 Flašot uz ESP32 Tasmota (Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at [tasmota.github.io/docs](https://tasmota.github.io/docs)
@@ -12,11 +16,11 @@ Tasmota konfigurācija:
 1.Konfigurēt input pin Piemēram PIN 16 kā skaitītāju (Counter) 
 <img width="363" height="641" alt="image" src="https://github.com/user-attachments/assets/d751170b-6cef-41d9-98aa-9d0062672e49" />
 
-Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistoru un noklusēti tas būs HIGH
+2.Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistoru un noklusēti tas būs HIGH
 
 <img width="502" height="863" alt="image" src="https://github.com/user-attachments/assets/c3631d7c-59c9-463e-ac82-799d48f1e318" />
 
-Pievienot sensoru pie ESP32 GND un PIN 16  
+3.Pievienot sensoru pie ESP32 GND un PIN 16  
 
 <img width="651" height="555" alt="image" src="https://github.com/user-attachments/assets/dca6b7d4-ee30-4ce5-9241-98360af1c840" />
 
