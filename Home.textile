@@ -30,18 +30,23 @@ Ar komandu
 -COUNTER1 - var ievadīt sākotnējo skatītāja rādījumu pie  COUNTER1 9030
 -CounterDebounce - nosaka minimālo laiku milisekundēs starp skaitījumiem
 -CounterDebounceLow - mosaka minimālo laiku milisekundēs, kad slēdzim ir jābūt nospiestam, lai ieskaitītu skaitījumu
-dokumentācija: https://tasmota.github.io/docs/Commands/#sensors
+dokumentācija: https://tasmota.github.io/docs/Commands/#sensors  
 
+
+Piekļuve pie web interfeisa
 <img width="403" height="481" alt="image" src="https://github.com/user-attachments/assets/455d251f-5490-4645-ba52-5d753e6fa919" />  
 
 
 
-Piekļuve pie web interfeisa
+
 XXX.Konfigurēt MQTT serveri, kur nosūtīt datus  
 
 <img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/51f26953-db43-4d94-8d84-b7398c1b9e18" />
 
 
+Piekļuve no Homeasistant puses  
+
+<img width="1583" height="528" alt="image" src="https://github.com/user-attachments/assets/e13dda50-2ccd-41a2-8ef6-acc6df0c3113" />
 
 
 
