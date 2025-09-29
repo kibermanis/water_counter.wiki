@@ -12,7 +12,7 @@ Tasmota konfigurācija:
 1.Konfigurēt input pin Piemēram PIN 16 kā skaitītāju (Counter) 
 <img width="363" height="641" alt="image" src="https://github.com/user-attachments/assets/d751170b-6cef-41d9-98aa-9d0062672e49" />
 
-Pin HIGH
+Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistoru un noklusēti tas būs HIGH
 
 <img width="502" height="863" alt="image" src="https://github.com/user-attachments/assets/c3631d7c-59c9-463e-ac82-799d48f1e318" />
 
