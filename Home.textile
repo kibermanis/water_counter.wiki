@@ -25,7 +25,7 @@ Konfigurējot PIN 16 kā "Counter" PIN 16 tiks pievienots pie pull-high rezistor
 <img width="651" height="555" alt="image" src="https://github.com/user-attachments/assets/dca6b7d4-ee30-4ce5-9241-98360af1c840" />
 
 
-Piekļuve pie web interfeisa
+Tasmota web interfeisā Consloles sadaļā konfigurē:
 Ar komandu 
 -COUNTER1 - var ievadīt sākotnējo skatītāja rādījumu pie  COUNTER1 9030
 -CounterDebounce - nosaka minimālo laiku milisekundēs starp skaitījumiem
@@ -36,7 +36,7 @@ dokumentācija: https://tasmota.github.io/docs/Commands/#sensors
 
 
 
-
+Piekļuve pie web interfeisa
 XXX.Konfigurēt MQTT serveri, kur nosūtīt datus  
 
 <img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/51f26953-db43-4d94-8d84-b7398c1b9e18" />
