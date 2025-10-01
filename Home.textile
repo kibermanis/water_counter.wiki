@@ -1,7 +1,9 @@
 Welcome to the water_counter wiki!
 
 Nepieciešamās komponentes:
-1. ESP32 
+1. ESP32   
+<img width="580" height="451" alt="image" src="https://github.com/user-attachments/assets/642babe7-4111-4b60-95cb-31be6c1e24d1" />
+
 2. Zenner impulsa modulis priekš ETKD/ETWD/MTWD ūdens skaitītājiem https://www.sanobaltic.com/lv/produkts/impulsa-modulis-udens-skaititajiem/
 Sensors ir aprīkots ar 47Ω, ¼ W aizsargājošu pretestību 
 <img width="292" height="188" alt="image" src="https://github.com/user-attachments/assets/b314617f-ff1b-423f-ad04-c9cdd3b7d0f7" />
